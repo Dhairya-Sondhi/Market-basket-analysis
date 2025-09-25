@@ -1,0 +1,40 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Environments
+env/
+.venv/
+venv/
+*.env
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.arrow
+
+# Large/derived CSV exports (keep if you want them on GitHub; otherwise ignore)
+onehot_transactions_clustered.csv
+association_rules_filtered.csv
+frequent_itemsets.csv
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
